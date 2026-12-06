@@ -10,11 +10,11 @@ Depends: firmware (>= 15.0), ellekit, preferenceloader
 Conflicts: com.chewmieser.freefall
 Replaces: com.chewmieser.freefall
 Filename: ./debs/com.rashad.freefallrootless_3.3.0_iphoneos-arm64.deb
-Size: 549856
-MD5sum: 561ca5b84673751b630885ba6c523322
-SHA1: 9629cd100fc5d4b724ca3f80dca83dc4a41a4471
-SHA256: 15ffc40dde093741613a38746bab7122184ebc7be75dbf9781cd35c6c01b9e94
-SHA512: 40158c8dadf6c6b0497d50f56e5e96e3be66d06261b5762211e05b26dd3bca6903840a47bcdbea3e60a197092e4d700f2384082a3a9196ec640b66765dc6bc29
+Size: 550408
+MD5sum: 2e8835065b67d34ea323227c69d46730
+SHA1: 12383af9da1648bf2bffb0310ef7d95842ffe98a
+SHA256: 6265bc7bbf6a9a5564f66065f8cb105669f9fa62943d4905db12897ad2bc73fc
+SHA512: adda891ac2b8f87e80aa5b0c6fb2c1b9d978b51af015c98e857196564f7254e2d8fad758195bd33e99f86c2ca96a7874a14db083c54712016d884da72c7aa366
 
 Package: com.rashad.nfccard
 Name: NFCCard
@@ -48,11 +48,11 @@ Replaces: com.rshad.adshield
 Homepage: https://github.com/Rshad97/Rshad97/tree/main/AdShield-Rootless
 Icon: https://rshad97.github.io/FreeFall-Rootless/assets/adshield.png
 Filename: ./debs/com.rshad.adshieldrootless_1.2.0_iphoneos-arm64.deb
-Size: 88238
-MD5sum: 67d49a60fd5ad60faddf4ad91da72baa
-SHA1: b112aeda4a8e47e2fb09fb5108a263df98cf43b5
-SHA256: 4307fb5374cc6f9736501da3f85b7f8478d6bc114ea08bf32a65449244500285
-SHA512: c60a7acdfb57eb864a34ce026777e0cdfb3154a6d647ba0b3f20339cf3b937c0c71e207d9b35a433c6fd88371ad5e7f025fd50ccad9554ea904e7c41d5dd3d5a
+Size: 88156
+MD5sum: bd391a7ebd48d32095943f2eab162a26
+SHA1: cadb0e5380fa89e9d339d2a8ba701f2adb0e1c01
+SHA256: 5015395d23b619e3389507badfbee3ffeb2ad4614ca38b26f5f9a256ffbb5e3c
+SHA512: ca2a2ca1ecef4760ce276ea0b08ae355d73cc75d17bbd9aae0d60ef3e734c601a03c995c430e94432b8d7a5cc85c4197ee745bfe176887a36eed1ec136444100
 
 Package: com.rshad.notifyglow
 Name: NotifyGlow
