@@ -3,15 +3,15 @@ Label: Rashad Repo
 Suite: stable
 Version: 1.1
 Codename: ios
-Date: Tue, 29 Dec 2026 07:24:26 GMT
+Date: Tue, 29 Dec 2026 20:09:35 GMT
 Architectures: iphoneos-arm64
 Components: main
 Description: Rashad's Sileo repository for rootless jailbreak packages
 MD5Sum:
- fdc4bf9bfedc6f276206e4c6fb5b3b1d             4487 Packages
- c1865e8efd94cc3d609b77dbc370c32f             1996 Packages.gz
- ded5de0e35b0c7dfa5a38062d934ca1a             2114 Packages.bz2
+ d734f2e20d6c343816e64feb2dd0bf1b             4487 Packages
+ 6f16d3eaa3ed6a178267fd9951f400fd             1999 Packages.gz
+ 2512f7973dbcc9d4667cd0ef04a96688             2116 Packages.bz2
 SHA256:
- ab6095206df28b39d7a66ecda4c56b50058f1e6bd21412a313bf8f895f187a79             4487 Packages
- c98a878092a357f0bee8e0d08fc67dda0f8486a9bd5dbdf821f25fa46b7c57f7             1996 Packages.gz
- b3def6d9faea7dad79c75d8ae74c40784a51e1cce645a33a4dcc58ebc8941b27             2114 Packages.bz2
+ aabf6827505a2c9459b9bf0d0b7f188f2644488b943c892ad80fab0682b9748e             4487 Packages
+ 118cef89a1ea13b9694b5114e1571c81c07516992182d772fb2cc92d557ee55e             1999 Packages.gz
+ 2038cf4f07a784c328dbe777ab782c697ca07d657040601498c399925feda0d4             2116 Packages.bz2
